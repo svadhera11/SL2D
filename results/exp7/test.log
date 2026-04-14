@@ -1,0 +1,50 @@
+Experiment 7: Test Phase
+============================================================
+  Test environments: 28
+  PI hparams: {'lr': 0.001, 'epsilon_defer': 0.1}
+  SIM hparams: {'lr': 0.001, 'epsilon_defer': 0.1}
+  Parallelism: 13 workers
+
+Computing oracles...
+  28 oracles in 10.1s
+
+Training (28 envs x 2 algos x 5 seeds = 280 runs)
+  [20/280] [2m, ~22m left]
+  [40/280] [3m, ~18m left]
+  [60/280] [4m, ~15m left]
+  [80/280] [5m, ~14m left]
+  [100/280] [7m, ~12m left]
+  [120/280] [8m, ~11m left]
+  [140/280] [9m, ~9m left]
+  [160/280] [10m, ~7m left]
+  [180/280] [11m, ~6m left]
+  [200/280] [12m, ~5m left]
+  [220/280] [13m, ~4m left]
+  [240/280] [14m, ~2m left]
+  [260/280] [15m, ~1m left]
+  [280/280] [15m, ~0m left]
+  Saved distribution plot to /Users/shivayvadhera/Documents/claude-code/sl2d_experiments/results/exp7/test_distribution.png
+  Saved pairwise scatter to /Users/shivayvadhera/Documents/claude-code/sl2d_experiments/results/exp7/paired_comparison.png
+
+============================================================
+Test Set Results (tuned hyperparameters)
+============================================================
+
+PI hparams: {'lr': 0.001, 'epsilon_defer': 0.1}
+SIM hparams: {'lr': 0.001, 'epsilon_defer': 0.1}
+Exp 4 defaults: lr=0.005, eps=0.2
+PI tuned matches default: False
+
+Head-to-head (28 test envs, 5 seeds):
+  PI strictly better:  28/28 (100%)
+  SIM strictly better: 0/28 (0%)
+  Ties:                0/28 (0%)
+
+  Mean J diff (PI - SIM): -0.1255 [-0.1729, -0.0780]
+  Wilcoxon p-value: 0.0000
+
+  PI frac_captured:  0.904 +/- 0.140
+  SIM frac_captured: 0.551 +/- 0.456
+
+Completed in 15m
+Saved to /Users/shivayvadhera/Documents/claude-code/sl2d_experiments/results/exp7/

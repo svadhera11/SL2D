@@ -1,0 +1,11 @@
+{
+  "PI": {
+    "lr": 0.001,
+    "epsilon_defer": 0.1
+  },
+  "SIM": {
+    "lr": 0.001,
+    "epsilon_defer": 0.1
+  },
+  "selection_criterion": "highest mean fraction_captured_nonstat, tiebreak by p10"
+}

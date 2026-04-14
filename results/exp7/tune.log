@@ -1,0 +1,65 @@
+Experiment 7: Hyperparameter Tuning (Tune Phase)
+============================================================
+  Parallelism: 13 workers
+
+Phase A: Filtering environments...
+  Total: 43, Tune: 15, Test: 28
+  Filter time: 16.7s
+
+Phase B: Sweep (9 configs x 15 envs x 2 seeds x 2 algos = 540 runs)
+  [20/540] [2m elapsed, ~41m remaining]
+  [40/540] [3m elapsed, ~33m remaining]
+  [60/540] [4m elapsed, ~29m remaining]
+  [80/540] [5m elapsed, ~28m remaining]
+  [100/540] [6m elapsed, ~26m remaining]
+  [120/540] [7m elapsed, ~24m remaining]
+  [140/540] [8m elapsed, ~23m remaining]
+  [160/540] [9m elapsed, ~21m remaining]
+  [180/540] [10m elapsed, ~20m remaining]
+  [200/540] [11m elapsed, ~19m remaining]
+  [220/540] [13m elapsed, ~19m remaining]
+  [240/540] [14m elapsed, ~17m remaining]
+  [260/540] [15m elapsed, ~16m remaining]
+  [280/540] [16m elapsed, ~15m remaining]
+  [300/540] [17m elapsed, ~14m remaining]
+  [320/540] [18m elapsed, ~12m remaining]
+  [340/540] [19m elapsed, ~11m remaining]
+  [360/540] [20m elapsed, ~10m remaining]
+  [380/540] [21m elapsed, ~9m remaining]
+  [400/540] [23m elapsed, ~8m remaining]
+  [420/540] [24m elapsed, ~7m remaining]
+  [440/540] [25m elapsed, ~6m remaining]
+  [460/540] [26m elapsed, ~5m remaining]
+  [480/540] [27m elapsed, ~3m remaining]
+  [500/540] [29m elapsed, ~2m remaining]
+  [520/540] [30m elapsed, ~1m remaining]
+  [540/540] [31m elapsed, ~0m remaining]
+
+  Sweep completed in 30.7m
+
+PI hyperparameter selection:
+  lr=0.001, eps=0.1: mean=0.8546, p10=0.5606
+  lr=0.001, eps=0.2: mean=0.8322, p10=0.5014
+  lr=0.001, eps=0.3: mean=0.7156, p10=0.4049
+  lr=0.005, eps=0.1: mean=0.6414, p10=0.3529
+  lr=0.005, eps=0.2: mean=0.8368, p10=0.4834
+  lr=0.005, eps=0.3: mean=0.7455, p10=0.4174
+  lr=0.01, eps=0.1: mean=0.4583, p10=0.0640
+  lr=0.01, eps=0.2: mean=0.8180, p10=0.4068
+  lr=0.01, eps=0.3: mean=0.7505, p10=0.4062
+  -> Best: lr=0.001, eps=0.1 (mean=0.8546, p10=0.5606)
+
+SIM hyperparameter selection:
+  lr=0.001, eps=0.1: mean=0.3774, p10=-0.9402
+  lr=0.001, eps=0.2: mean=0.3609, p10=-0.1917
+  lr=0.001, eps=0.3: mean=0.2990, p10=-0.9402
+  lr=0.005, eps=0.1: mean=0.1444, p10=-0.2212
+  lr=0.005, eps=0.2: mean=0.1390, p10=-0.2241
+  lr=0.005, eps=0.3: mean=0.1360, p10=-0.2673
+  lr=0.01, eps=0.1: mean=0.1441, p10=-0.2212
+  lr=0.01, eps=0.2: mean=0.1377, p10=-0.2058
+  lr=0.01, eps=0.3: mean=0.1424, p10=-0.2051
+  -> Best: lr=0.001, eps=0.1 (mean=0.3774, p10=-0.9402)
+
+Total time: 31.0m (filter: 1859s, sweep: 30.7m)
+Saved to /Users/shivayvadhera/Documents/claude-code/sl2d_experiments/results/exp7/

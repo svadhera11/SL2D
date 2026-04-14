@@ -1,0 +1,365 @@
+Experiment 9: Deferral Critic Ablation
+============================================================
+
+Phase A: Filtering environments...
+  Retained: 43 environments
+
+Phase B: Training sweep (43 envs x 2 algos x 3 seeds)
+
+  [1/43] c=0.1, lava=6, seed=0 [0m elapsed, ~0m remaining]
+    full seed=0: J=0.5826 agree=0.84 R2=0.52
+    full seed=1: J=0.5824 agree=0.88 R2=0.53
+    full seed=2: J=0.5824 agree=0.88 R2=0.52
+    single_critic seed=0: J=0.5824 agree=0.84 R2=0.63
+    single_critic seed=1: J=0.5826 agree=0.83 R2=0.51
+    single_critic seed=2: J=0.5824 agree=0.86 R2=0.52
+
+  [2/43] c=0.1, lava=6, seed=1 [4m elapsed, ~186m remaining]
+    full seed=0: J=0.9862 agree=0.91 R2=0.90
+    full seed=1: J=0.9858 agree=0.94 R2=0.85
+    full seed=2: J=1.1957 agree=0.86 R2=0.90
+    single_critic seed=0: J=0.9820 agree=0.84 R2=0.79
+    single_critic seed=1: J=0.9954 agree=0.81 R2=0.75
+    single_critic seed=2: J=0.9840 agree=0.84 R2=0.88
+
+  [3/43] c=0.1, lava=6, seed=2 [9m elapsed, ~175m remaining]
+    full seed=0: J=0.9732 agree=0.70 R2=0.55
+    full seed=1: J=1.1364 agree=0.80 R2=0.56
+    full seed=2: J=1.0096 agree=0.75 R2=0.56
+    single_critic seed=0: J=0.9721 agree=0.73 R2=0.56
+    single_critic seed=1: J=1.0882 agree=0.75 R2=0.54
+    single_critic seed=2: J=0.9602 agree=0.73 R2=0.51
+
+  [4/43] c=0.1, lava=6, seed=3 [13m elapsed, ~167m remaining]
+    full seed=0: J=0.6654 agree=0.86 R2=0.92
+    full seed=1: J=0.6631 agree=0.88 R2=0.92
+    full seed=2: J=0.6632 agree=0.83 R2=0.92
+    single_critic seed=0: J=0.6656 agree=0.83 R2=0.92
+    single_critic seed=1: J=0.6638 agree=0.89 R2=0.94
+    single_critic seed=2: J=0.6644 agree=0.83 R2=0.93
+
+  [5/43] c=0.1, lava=6, seed=7 [17m elapsed, ~164m remaining]
+    full seed=0: J=0.6214 agree=0.77 R2=0.10
+    full seed=1: J=0.6166 agree=0.78 R2=0.15
+    full seed=2: J=0.6223 agree=0.81 R2=0.13
+    single_critic seed=0: J=0.6221 agree=0.77 R2=0.17
+    single_critic seed=1: J=0.6202 agree=0.72 R2=0.10
+    single_critic seed=2: J=0.6195 agree=0.70 R2=0.14
+
+  [6/43] c=0.1, lava=6, seed=8 [21m elapsed, ~159m remaining]
+    full seed=0: J=0.5973 agree=0.97 R2=0.91
+    full seed=1: J=0.5973 agree=0.97 R2=0.90
+    full seed=2: J=0.5973 agree=0.97 R2=0.91
+    single_critic seed=0: J=0.5944 agree=0.94 R2=0.88
+    single_critic seed=1: J=0.5914 agree=0.92 R2=0.91
+    single_critic seed=2: J=0.5944 agree=0.92 R2=0.70
+
+  [7/43] c=0.1, lava=8, seed=0 [25m elapsed, ~155m remaining]
+    full seed=0: J=0.6572 agree=0.89 R2=0.49
+    full seed=1: J=0.6571 agree=0.84 R2=0.49
+    full seed=2: J=0.6570 agree=0.88 R2=0.43
+    single_critic seed=0: J=0.6572 agree=0.89 R2=0.45
+    single_critic seed=1: J=1.5881 agree=0.84 R2=0.45
+    single_critic seed=2: J=0.9957 agree=0.77 R2=0.41
+
+  [8/43] c=0.1, lava=8, seed=1 [29m elapsed, ~150m remaining]
+    full seed=0: J=0.9877 agree=0.89 R2=0.53
+    full seed=1: J=0.9702 agree=0.83 R2=0.58
+    full seed=2: J=0.9680 agree=0.88 R2=0.63
+    single_critic seed=0: J=1.1134 agree=0.78 R2=0.22
+    single_critic seed=1: J=1.4975 agree=0.78 R2=-1.47
+    single_critic seed=2: J=0.9772 agree=0.92 R2=0.37
+
+  [9/43] c=0.1, lava=8, seed=2 [33m elapsed, ~145m remaining]
+    full seed=0: J=0.9366 agree=0.72 R2=0.20
+    full seed=1: J=0.9695 agree=0.73 R2=0.26
+    full seed=2: J=0.9661 agree=0.70 R2=-0.20
+    single_critic seed=0: J=0.9619 agree=0.70 R2=0.58
+    single_critic seed=1: J=0.9768 agree=0.75 R2=0.48
+    single_critic seed=2: J=0.9730 agree=0.77 R2=0.21
+
+  [10/43] c=0.1, lava=8, seed=3 [37m elapsed, ~140m remaining]
+    full seed=0: J=0.6523 agree=0.94 R2=0.85
+    full seed=1: J=0.6789 agree=0.97 R2=0.85
+    full seed=2: J=0.6531 agree=0.92 R2=0.85
+    single_critic seed=0: J=1.5911 agree=0.92 R2=0.84
+    single_critic seed=1: J=0.6793 agree=0.94 R2=0.66
+    single_critic seed=2: J=0.6523 agree=0.92 R2=0.86
+
+  [11/43] c=0.1, lava=8, seed=6 [40m elapsed, ~133m remaining]
+    full seed=0: J=0.6256 agree=0.92 R2=0.74
+    full seed=1: J=0.6256 agree=0.92 R2=0.75
+    full seed=2: J=0.6256 agree=0.91 R2=0.76
+    single_critic seed=0: J=0.6256 agree=0.92 R2=0.72
+    single_critic seed=1: J=0.6256 agree=0.92 R2=0.76
+    single_critic seed=2: J=0.6256 agree=0.92 R2=0.76
+
+  [12/43] c=0.1, lava=8, seed=7 [44m elapsed, ~127m remaining]
+    full seed=0: J=0.6109 agree=0.78 R2=0.17
+    full seed=1: J=0.6125 agree=0.77 R2=0.17
+    full seed=2: J=0.6115 agree=0.81 R2=0.19
+    single_critic seed=0: J=0.6183 agree=0.77 R2=0.18
+    single_critic seed=1: J=0.6106 agree=0.77 R2=0.17
+    single_critic seed=2: J=0.6079 agree=0.80 R2=0.19
+
+  [13/43] c=0.1, lava=8, seed=8 [48m elapsed, ~123m remaining]
+    full seed=0: J=0.5966 agree=0.91 R2=0.79
+    full seed=1: J=0.5966 agree=0.92 R2=0.81
+    full seed=2: J=0.5966 agree=0.92 R2=0.80
+    single_critic seed=0: J=0.5978 agree=0.89 R2=0.82
+    single_critic seed=1: J=0.5921 agree=0.92 R2=0.79
+    single_critic seed=2: J=0.5966 agree=0.91 R2=0.78
+
+  [14/43] c=0.1, lava=10, seed=1 [51m elapsed, ~117m remaining]
+    full seed=0: J=0.9678 agree=0.83 R2=0.48
+    full seed=1: J=0.9883 agree=0.86 R2=0.40
+    full seed=2: J=0.9822 agree=0.83 R2=0.54
+    single_critic seed=0: J=0.9694 agree=0.81 R2=0.25
+    single_critic seed=1: J=0.9818 agree=0.75 R2=0.35
+    single_critic seed=2: J=1.5055 agree=0.81 R2=0.48
+
+  [15/43] c=0.1, lava=10, seed=2 [55m elapsed, ~113m remaining]
+    full seed=0: J=1.1336 agree=0.73 R2=0.53
+    full seed=1: J=1.0035 agree=0.81 R2=0.47
+    full seed=2: J=0.9952 agree=0.77 R2=0.37
+    single_critic seed=0: J=0.9886 agree=0.81 R2=0.55
+    single_critic seed=1: J=1.1354 agree=0.72 R2=0.56
+    single_critic seed=2: J=1.0033 agree=0.77 R2=-0.02
+
+  [16/43] c=0.1, lava=10, seed=3 [58m elapsed, ~108m remaining]
+    full seed=0: J=0.6703 agree=0.94 R2=0.90
+    full seed=1: J=0.6703 agree=0.94 R2=0.91
+    full seed=2: J=0.6703 agree=0.92 R2=0.92
+    single_critic seed=0: J=0.6712 agree=0.92 R2=0.90
+    single_critic seed=1: J=0.6827 agree=0.89 R2=0.92
+    single_critic seed=2: J=0.6703 agree=0.92 R2=0.92
+
+  [17/43] c=0.1, lava=10, seed=5 [61m elapsed, ~103m remaining]
+    full seed=0: J=0.6630 agree=0.89 R2=0.80
+    full seed=1: J=0.6629 agree=0.89 R2=0.80
+    full seed=2: J=0.6717 agree=0.83 R2=0.80
+    single_critic seed=0: J=0.7034 agree=0.88 R2=0.80
+    single_critic seed=1: J=0.6717 agree=0.88 R2=0.80
+    single_critic seed=2: J=0.6637 agree=0.91 R2=0.81
+
+  [18/43] c=0.1, lava=10, seed=6 [65m elapsed, ~99m remaining]
+    full seed=0: J=0.8955 agree=0.91 R2=0.86
+    full seed=1: J=0.9448 agree=0.83 R2=0.77
+    full seed=2: J=0.9038 agree=0.89 R2=0.88
+    single_critic seed=0: J=1.1756 agree=0.88 R2=0.86
+    single_critic seed=1: J=0.9632 agree=0.78 R2=0.71
+    single_critic seed=2: J=0.9032 agree=0.84 R2=0.87
+
+  [19/43] c=0.1, lava=10, seed=7 [69m elapsed, ~95m remaining]
+    full seed=0: J=0.8129 agree=0.70 R2=0.05
+    full seed=1: J=0.8154 agree=0.70 R2=0.07
+    full seed=2: J=0.7682 agree=0.64 R2=0.07
+    single_critic seed=0: J=0.7988 agree=0.69 R2=0.12
+    single_critic seed=1: J=0.7900 agree=0.75 R2=0.07
+    single_critic seed=2: J=1.5892 agree=0.70 R2=0.00
+
+  [20/43] c=0.1, lava=10, seed=8 [72m elapsed, ~91m remaining]
+    full seed=0: J=0.6203 agree=0.95 R2=0.76
+    full seed=1: J=0.6203 agree=0.95 R2=0.74
+    full seed=2: J=0.6203 agree=0.95 R2=0.75
+    single_critic seed=0: J=1.5309 agree=0.91 R2=0.75
+    single_critic seed=1: J=0.6341 agree=0.92 R2=0.79
+    single_critic seed=2: J=0.6203 agree=0.97 R2=0.66
+
+  [21/43] c=0.15, lava=6, seed=0 [75m elapsed, ~86m remaining]
+    full seed=0: J=0.7375 agree=0.86 R2=0.67
+    full seed=1: J=0.7381 agree=0.86 R2=0.68
+    full seed=2: J=0.7374 agree=0.84 R2=0.66
+    single_critic seed=0: J=0.7374 agree=0.86 R2=0.69
+    single_critic seed=1: J=0.7374 agree=0.88 R2=0.67
+    single_critic seed=2: J=0.7374 agree=0.88 R2=0.68
+
+  [22/43] c=0.15, lava=6, seed=3 [79m elapsed, ~83m remaining]
+    full seed=0: J=0.8307 agree=0.91 R2=0.92
+    full seed=1: J=0.8307 agree=0.91 R2=0.92
+    full seed=2: J=0.8307 agree=0.91 R2=0.92
+    single_critic seed=0: J=0.8307 agree=0.91 R2=0.92
+    single_critic seed=1: J=0.8307 agree=0.91 R2=0.91
+    single_critic seed=2: J=0.8307 agree=0.91 R2=0.92
+
+  [23/43] c=0.15, lava=6, seed=7 [82m elapsed, ~78m remaining]
+    full seed=0: J=0.7879 agree=0.81 R2=0.55
+    full seed=1: J=0.7801 agree=0.81 R2=0.58
+    full seed=2: J=0.7879 agree=0.81 R2=0.52
+    single_critic seed=0: J=0.7803 agree=0.77 R2=0.54
+    single_critic seed=1: J=0.7753 agree=0.80 R2=0.55
+    single_critic seed=2: J=0.7768 agree=0.81 R2=0.58
+
+  [24/43] c=0.15, lava=6, seed=8 [85m elapsed, ~74m remaining]
+    full seed=0: J=0.7559 agree=0.97 R2=0.93
+    full seed=1: J=0.7559 agree=0.97 R2=0.93
+    full seed=2: J=0.7559 agree=0.97 R2=0.93
+    single_critic seed=0: J=0.9301 agree=0.95 R2=0.82
+    single_critic seed=1: J=0.7565 agree=0.94 R2=0.92
+    single_critic seed=2: J=0.7559 agree=0.97 R2=0.93
+
+  [25/43] c=0.15, lava=8, seed=0 [88m elapsed, ~70m remaining]
+    full seed=0: J=0.8581 agree=0.84 R2=0.64
+    full seed=1: J=0.8581 agree=0.84 R2=0.61
+    full seed=2: J=0.8581 agree=0.83 R2=0.58
+    single_critic seed=0: J=0.8598 agree=0.88 R2=0.63
+    single_critic seed=1: J=0.8590 agree=0.89 R2=0.57
+    single_critic seed=2: J=0.8971 agree=0.84 R2=0.38
+
+  [26/43] c=0.15, lava=8, seed=3 [91m elapsed, ~66m remaining]
+    full seed=0: J=0.8134 agree=0.95 R2=0.93
+    full seed=1: J=0.8134 agree=0.95 R2=0.93
+    full seed=2: J=0.8134 agree=0.95 R2=0.92
+    single_critic seed=0: J=0.8134 agree=0.95 R2=0.93
+    single_critic seed=1: J=0.8134 agree=0.95 R2=0.91
+    single_critic seed=2: J=0.8134 agree=0.95 R2=0.92
+
+  [27/43] c=0.15, lava=8, seed=6 [92m elapsed, ~60m remaining]
+    full seed=0: J=0.7726 agree=0.95 R2=0.83
+    full seed=1: J=0.7726 agree=0.97 R2=0.84
+    full seed=2: J=0.7726 agree=0.97 R2=0.85
+    single_critic seed=0: J=0.7726 agree=0.97 R2=0.84
+    single_critic seed=1: J=0.7726 agree=0.97 R2=0.84
+    single_critic seed=2: J=0.7726 agree=0.97 R2=0.84
+
+  [28/43] c=0.15, lava=8, seed=7 [95m elapsed, ~57m remaining]
+    full seed=0: J=0.7626 agree=0.78 R2=0.58
+    full seed=1: J=0.7637 agree=0.81 R2=0.64
+    full seed=2: J=0.7838 agree=0.80 R2=0.56
+    single_critic seed=0: J=0.7716 agree=0.84 R2=0.63
+    single_critic seed=1: J=1.0569 agree=0.75 R2=-0.39
+    single_critic seed=2: J=0.7838 agree=0.81 R2=0.55
+
+  [29/43] c=0.15, lava=8, seed=8 [99m elapsed, ~53m remaining]
+    full seed=0: J=0.7592 agree=0.94 R2=0.93
+    full seed=1: J=0.7592 agree=0.94 R2=0.93
+    full seed=2: J=0.7592 agree=0.94 R2=0.94
+    single_critic seed=0: J=0.7592 agree=0.94 R2=0.93
+    single_critic seed=1: J=0.7592 agree=0.94 R2=0.93
+    single_critic seed=2: J=0.7598 agree=0.92 R2=0.92
+
+  [30/43] c=0.15, lava=10, seed=3 [101m elapsed, ~49m remaining]
+    full seed=0: J=0.8159 agree=0.97 R2=0.92
+    full seed=1: J=0.8159 agree=0.97 R2=0.93
+    full seed=2: J=0.8159 agree=0.97 R2=0.92
+    single_critic seed=0: J=0.8159 agree=0.97 R2=0.94
+    single_critic seed=1: J=0.8159 agree=0.97 R2=0.94
+    single_critic seed=2: J=0.8159 agree=0.97 R2=0.93
+
+  [31/43] c=0.15, lava=10, seed=5 [101m elapsed, ~44m remaining]
+    full seed=0: J=0.8011 agree=0.91 R2=0.73
+    full seed=1: J=0.8011 agree=0.91 R2=0.73
+    full seed=2: J=0.8011 agree=0.91 R2=0.72
+    single_critic seed=0: J=0.8011 agree=0.91 R2=0.73
+    single_critic seed=1: J=0.8011 agree=0.92 R2=0.74
+    single_critic seed=2: J=0.8011 agree=0.89 R2=0.74
+
+  [32/43] c=0.15, lava=10, seed=8 [104m elapsed, ~40m remaining]
+    full seed=0: J=0.7791 agree=0.97 R2=0.92
+    full seed=1: J=0.7804 agree=0.95 R2=0.93
+    full seed=2: J=0.7804 agree=0.95 R2=0.92
+    single_critic seed=0: J=0.7791 agree=0.97 R2=0.91
+    single_critic seed=1: J=1.1862 agree=0.89 R2=0.28
+    single_critic seed=2: J=0.7770 agree=0.92 R2=0.92
+
+  [33/43] c=0.2, lava=6, seed=0 [107m elapsed, ~37m remaining]
+    full seed=0: J=0.8905 agree=0.86 R2=0.68
+    full seed=1: J=0.8905 agree=0.86 R2=0.65
+    full seed=2: J=0.8906 agree=0.89 R2=0.68
+    single_critic seed=0: J=0.8905 agree=0.84 R2=0.65
+    single_critic seed=1: J=0.8906 agree=0.88 R2=0.68
+    single_critic seed=2: J=0.8905 agree=0.84 R2=0.64
+
+  [34/43] c=0.2, lava=6, seed=3 [110m elapsed, ~33m remaining]
+    full seed=0: J=0.9694 agree=0.95 R2=0.87
+    full seed=1: J=0.9694 agree=0.95 R2=0.86
+    full seed=2: J=0.9694 agree=0.95 R2=0.87
+    single_critic seed=0: J=0.9695 agree=0.97 R2=0.87
+    single_critic seed=1: J=0.9692 agree=0.94 R2=0.87
+    single_critic seed=2: J=0.9694 agree=0.95 R2=0.87
+
+  [35/43] c=0.2, lava=6, seed=7 [112m elapsed, ~30m remaining]
+    full seed=0: J=0.9254 agree=0.81 R2=0.62
+    full seed=1: J=0.9235 agree=0.80 R2=0.61
+    full seed=2: J=0.9251 agree=0.83 R2=0.62
+    single_critic seed=0: J=0.9253 agree=0.78 R2=0.60
+    single_critic seed=1: J=0.9253 agree=0.83 R2=0.61
+    single_critic seed=2: J=0.9252 agree=0.83 R2=0.63
+
+  [36/43] c=0.2, lava=6, seed=8 [115m elapsed, ~26m remaining]
+    full seed=0: J=0.9111 agree=0.95 R2=0.89
+    full seed=1: J=0.9154 agree=0.98 R2=0.88
+    full seed=2: J=0.9154 agree=0.98 R2=0.89
+    single_critic seed=0: J=0.9154 agree=0.98 R2=0.88
+    single_critic seed=1: J=0.9135 agree=0.97 R2=0.88
+    single_critic seed=2: J=0.9154 agree=0.98 R2=0.89
+
+  [37/43] c=0.2, lava=8, seed=0 [119m elapsed, ~23m remaining]
+    full seed=0: J=1.0690 agree=0.84 R2=0.65
+    full seed=1: J=1.2182 agree=0.84 R2=0.69
+    full seed=2: J=1.0687 agree=0.88 R2=0.68
+    single_critic seed=0: J=2.6744 agree=0.81 R2=0.68
+    single_critic seed=1: J=1.0576 agree=0.86 R2=0.64
+    single_critic seed=2: J=1.0688 agree=0.88 R2=0.70
+
+  [38/43] c=0.2, lava=8, seed=3 [122m elapsed, ~20m remaining]
+    full seed=0: J=0.9468 agree=1.00 R2=0.88
+    full seed=1: J=0.9468 agree=1.00 R2=0.88
+    full seed=2: J=0.9468 agree=1.00 R2=0.88
+    single_critic seed=0: J=0.9468 agree=1.00 R2=0.88
+    single_critic seed=1: J=1.2252 agree=0.98 R2=0.85
+    single_critic seed=2: J=0.9466 agree=0.98 R2=0.84
+
+  [39/43] c=0.2, lava=8, seed=7 [123m elapsed, ~16m remaining]
+    full seed=0: J=0.9072 agree=0.88 R2=0.62
+    full seed=1: J=0.9054 agree=0.86 R2=0.67
+    full seed=2: J=0.9054 agree=0.86 R2=0.67
+    single_critic seed=0: J=0.9055 agree=0.83 R2=0.68
+    single_critic seed=1: J=0.9074 agree=0.83 R2=0.65
+    single_critic seed=2: J=0.9057 agree=0.81 R2=0.65
+
+  [40/43] c=0.2, lava=8, seed=8 [127m elapsed, ~13m remaining]
+    full seed=0: J=0.9096 agree=0.98 R2=0.90
+    full seed=1: J=0.9140 agree=1.00 R2=0.90
+    full seed=2: J=0.9140 agree=1.00 R2=0.90
+    single_critic seed=0: J=0.9140 agree=1.00 R2=0.89
+    single_critic seed=1: J=0.9140 agree=1.00 R2=0.89
+    single_critic seed=2: J=0.9096 agree=0.98 R2=0.89
+
+  [41/43] c=0.2, lava=10, seed=3 [129m elapsed, ~10m remaining]
+    full seed=0: J=0.9468 agree=1.00 R2=0.91
+    full seed=1: J=0.9468 agree=1.00 R2=0.90
+    full seed=2: J=0.9468 agree=1.00 R2=0.91
+    single_critic seed=0: J=0.9468 agree=1.00 R2=0.92
+    single_critic seed=1: J=0.9468 agree=1.00 R2=0.92
+    single_critic seed=2: J=0.9468 agree=1.00 R2=0.88
+
+  [42/43] c=0.2, lava=10, seed=5 [130m elapsed, ~6m remaining]
+    full seed=0: J=0.9289 agree=0.88 R2=0.70
+    full seed=1: J=0.9289 agree=0.89 R2=0.69
+    full seed=2: J=0.9289 agree=0.88 R2=0.69
+    single_critic seed=0: J=0.9289 agree=0.89 R2=0.70
+    single_critic seed=1: J=0.9289 agree=0.89 R2=0.70
+    single_critic seed=2: J=0.9289 agree=0.88 R2=0.69
+
+  [43/43] c=0.2, lava=10, seed=8 [133m elapsed, ~3m remaining]
+    full seed=0: J=0.9225 agree=0.98 R2=0.87
+    full seed=1: J=0.9224 agree=1.00 R2=0.87
+    full seed=2: J=0.9224 agree=1.00 R2=0.87
+    single_critic seed=0: J=0.9224 agree=1.00 R2=0.86
+    single_critic seed=1: J=0.9224 agree=1.00 R2=0.87
+    single_critic seed=2: J=0.9224 agree=1.00 R2=0.86
+
+============================================================
+Phase C: Aggregation
+  Saved pairwise scatter to /Users/shivayvadhera/Documents/claude-code/sl2d_experiments/results/exp9/ablation_plot.png
+
+Head-to-head (43 environments):
+  Full AC-DVH strictly better:    25/43 (58%)
+  Single-critic strictly better:  11/43 (26%)
+  Ties:                           7/43 (16%)
+
+  J gap (single - full) mean:     0.0604 +/- 0.1229
+  Pairwise R2: 0.585, Spearman: 0.759
+
+Saved to /Users/shivayvadhera/Documents/claude-code/sl2d_experiments/results/exp9/

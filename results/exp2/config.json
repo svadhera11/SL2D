@@ -1,0 +1,16 @@
+{
+  "seed": 0,
+  "n_seeds": 5,
+  "env_seed": 8,
+  "horizon": 20,
+  "interruption_cost": 0.1,
+  "slip_prob": 0.1,
+  "step_penalty": 0.02,
+  "n_lava": 8,
+  "n_outer": 15,
+  "n_inner": 50000,
+  "lr": 0.005,
+  "epsilon_defer": 0.2,
+  "gamma": 1.0,
+  "method": "policy_iteration_with_td"
+}

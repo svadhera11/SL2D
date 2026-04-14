@@ -1,0 +1,18 @@
+{
+  "seed": 0,
+  "n_seeds": 5,
+  "horizons": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    24
+  ],
+  "interruption_cost": 0.2,
+  "n_outer": 15,
+  "n_inner": 20000,
+  "lr": 0.01,
+  "epsilon_defer": 0.2,
+  "gamma": 1.0
+}

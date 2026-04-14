@@ -1,0 +1,32 @@
+{
+  "n_environments": 43,
+  "n_seeds": 3,
+  "policy_iteration": {
+    "mean": 2.4537307171138076,
+    "std": 5.130999494611037,
+    "median": 1.0010586295584565,
+    "p10": 0.9767451291986147,
+    "p90": 2.335837401931896,
+    "frac_ge_0.9": 0.9689922480620154
+  },
+  "simultaneous_update": {
+    "mean": 0.4576673502792334,
+    "std": 0.5810997553442594,
+    "median": 0.5154654889424838,
+    "p10": -0.18815977521344018,
+    "p90": 0.9917350375478013,
+    "frac_ge_0.9": 0.32558139534883723
+  },
+  "mean_paired_gap": 1.9960633668345744,
+  "std_paired_gap": 5.091971941495125,
+  "pairwise_R2": 0.014315817527381276,
+  "pairwise_spearman": 0.25354877680459076,
+  "head_to_head": {
+    "PI_better": 35,
+    "SIM_better": 0,
+    "ties": 8,
+    "total_environments": 43,
+    "mean_J_gap_SIM_minus_PI": 0.2438,
+    "note": "Horizon-agnostic comparison: does PI achieve lower J than SIM on the same environment?"
+  }
+}

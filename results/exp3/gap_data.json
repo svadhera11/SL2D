@@ -1,0 +1,104 @@
+[
+  {
+    "H": 4,
+    "n_traps": 2,
+    "J_star": 0.4,
+    "J_myopic": 2.0,
+    "J_sl2d_mean": 0.4,
+    "J_sl2d_std": 0.0,
+    "J_sl2d_per_seed": [
+      0.4,
+      0.4,
+      0.4,
+      0.4,
+      0.4
+    ],
+    "gap_myopic_star": 1.6,
+    "gap_myopic_sl2d": 1.6
+  },
+  {
+    "H": 8,
+    "n_traps": 4,
+    "J_star": 0.8,
+    "J_myopic": 4.0,
+    "J_sl2d_mean": 0.8,
+    "J_sl2d_std": 0.0,
+    "J_sl2d_per_seed": [
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8
+    ],
+    "gap_myopic_star": 3.2,
+    "gap_myopic_sl2d": 3.2
+  },
+  {
+    "H": 12,
+    "n_traps": 6,
+    "J_star": 1.2,
+    "J_myopic": 6.0,
+    "J_sl2d_mean": 1.2,
+    "J_sl2d_std": 0.0,
+    "J_sl2d_per_seed": [
+      1.2,
+      1.2,
+      1.2,
+      1.2,
+      1.2
+    ],
+    "gap_myopic_star": 4.8,
+    "gap_myopic_sl2d": 4.8
+  },
+  {
+    "H": 16,
+    "n_traps": 8,
+    "J_star": 1.5999999999999999,
+    "J_myopic": 8.0,
+    "J_sl2d_mean": 1.5999999999999999,
+    "J_sl2d_std": 0.0,
+    "J_sl2d_per_seed": [
+      1.5999999999999999,
+      1.5999999999999999,
+      1.5999999999999999,
+      1.5999999999999999,
+      1.5999999999999999
+    ],
+    "gap_myopic_star": 6.4,
+    "gap_myopic_sl2d": 6.4
+  },
+  {
+    "H": 20,
+    "n_traps": 10,
+    "J_star": 1.9999999999999998,
+    "J_myopic": 10.0,
+    "J_sl2d_mean": 1.9999999999999996,
+    "J_sl2d_std": 2.220446049250313e-16,
+    "J_sl2d_per_seed": [
+      1.9999999999999998,
+      1.9999999999999998,
+      1.9999999999999998,
+      1.9999999999999998,
+      1.9999999999999998
+    ],
+    "gap_myopic_star": 8.0,
+    "gap_myopic_sl2d": 8.0
+  },
+  {
+    "H": 24,
+    "n_traps": 12,
+    "J_star": 2.4,
+    "J_myopic": 12.0,
+    "J_sl2d_mean": 2.4,
+    "J_sl2d_std": 0.0,
+    "J_sl2d_per_seed": [
+      2.4,
+      2.4,
+      2.4,
+      2.4,
+      2.4
+    ],
+    "gap_myopic_star": 9.6,
+    "gap_myopic_sl2d": 9.6
+  }
+]

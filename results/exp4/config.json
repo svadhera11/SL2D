@@ -1,0 +1,31 @@
+{
+  "seed": 0,
+  "n_seeds": 3,
+  "max_env_seed": 5,
+  "c_values": [
+    0.1,
+    0.15,
+    0.2
+  ],
+  "n_lava_values": [
+    6,
+    8,
+    10
+  ],
+  "horizon": 20,
+  "slip_prob": 0.1,
+  "step_penalty": 0.02,
+  "gamma": 1.0,
+  "pi_n_outer": 15,
+  "pi_n_inner": 50000,
+  "pi_lr": 0.005,
+  "pi_epsilon_defer": 0.2,
+  "sim_n_episodes": 200000,
+  "sim_lr": 0.005,
+  "sim_tau_start": 3.0,
+  "sim_tau_end": 0.05,
+  "sim_epsilon_defer": 0.2,
+  "min_margin": 0.1,
+  "max_defer_frac": 0.7,
+  "min_disagreements": 5
+}

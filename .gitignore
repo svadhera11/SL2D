@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.conda/
+*.egg-info/
+.DS_Store
+*_tmp.html

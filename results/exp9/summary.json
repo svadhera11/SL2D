@@ -1,0 +1,21 @@
+{
+  "n_environments": 43,
+  "full_strictly_better": 25,
+  "single_critic_strictly_better": 11,
+  "ties": 7,
+  "j_gap_mean": 0.06040096014969098,
+  "j_gap_std": 0.12293418207150081,
+  "j_gap_median": 0.0001947572108501605,
+  "pairwise_r2": 0.5853991034109651,
+  "pairwise_spearman": 0.7591362126245847,
+  "wilcoxon_statistic": 579.0,
+  "wilcoxon_p_value": 0.0012,
+  "wilcoxon_alternative": "greater (H1: single_critic J > full J, i.e. full is better)",
+  "post_hoc": {
+    "single_wins_mean_c": 0.13,
+    "single_wins_mean_margin": 0.421,
+    "full_wins_mean_c": 0.13,
+    "full_wins_mean_margin": 0.422,
+    "note": "No structural pattern distinguishes environments where single-critic wins. Mean c and margin are nearly identical. Single-critic wins are mostly marginal (max gap 0.069), while full AC-DVH wins include larger gaps."
+  }
+}
